@@ -1,0 +1,101 @@
+antecedents,consequents,support,confidence,lift
+frozenset({'IsWorking'}),frozenset({'LongTime'}),0.3333333333333333,1.0,3.0
+frozenset({'LongTime'}),frozenset({'IsWorking'}),0.3333333333333333,1.0,3.0
+frozenset({'IsWorking'}),"frozenset({'LongTime', 'MiddleAge'})",0.3333333333333333,1.0,3.0
+"frozenset({'LongTime', 'MiddleAge'})",frozenset({'IsWorking'}),0.3333333333333333,1.0,3.0
+"frozenset({'Religious', 'HasFamily'})",frozenset({'YoungAge'}),0.3333333333333333,1.0,3.0
+frozenset({'YoungAge'}),"frozenset({'Religious', 'HasFamily'})",0.3333333333333333,1.0,3.0
+"frozenset({'IsWorking', 'Hobbies'})","frozenset({'LongTime', 'MiddleAge'})",0.3333333333333333,1.0,3.0
+frozenset({'LongTime'}),"frozenset({'IsWorking', 'MiddleAge', 'Hobbies'})",0.3333333333333333,1.0,3.0
+frozenset({'IsWorking'}),"frozenset({'LongTime', 'MiddleAge', 'Hobbies'})",0.3333333333333333,1.0,3.0
+"frozenset({'LongTime', 'MiddleAge', 'Hobbies'})",frozenset({'IsWorking'}),0.3333333333333333,1.0,3.0
+frozenset({'MediumTime'}),"frozenset({'Support_Group', 'Social_Club'})",0.3333333333333333,1.0,3.0
+"frozenset({'Support_Group', 'Social_Club'})",frozenset({'MediumTime'}),0.3333333333333333,1.0,3.0
+"frozenset({'LongTime', 'Hobbies'})",frozenset({'IsWorking'}),0.3333333333333333,1.0,3.0
+"frozenset({'IsWorking', 'Hobbies'})",frozenset({'LongTime'}),0.3333333333333333,1.0,3.0
+frozenset({'LongTime'}),"frozenset({'IsWorking', 'Hobbies'})",0.3333333333333333,1.0,3.0
+frozenset({'IsWorking'}),"frozenset({'LongTime', 'Hobbies'})",0.3333333333333333,1.0,3.0
+"frozenset({'LongTime', 'Hobbies'})","frozenset({'IsWorking', 'MiddleAge'})",0.3333333333333333,1.0,3.0
+"frozenset({'IsWorking', 'MiddleAge'})","frozenset({'LongTime', 'Hobbies'})",0.3333333333333333,1.0,3.0
+"frozenset({'LongTime', 'MiddleAge'})","frozenset({'IsWorking', 'Hobbies'})",0.3333333333333333,1.0,3.0
+"frozenset({'IsWorking', 'MiddleAge', 'Hobbies'})",frozenset({'LongTime'}),0.3333333333333333,1.0,3.0
+"frozenset({'IsWorking', 'MiddleAge'})",frozenset({'LongTime'}),0.3333333333333333,1.0,3.0
+frozenset({'LongTime'}),"frozenset({'IsWorking', 'MiddleAge'})",0.3333333333333333,1.0,3.0
+frozenset({'IsWorking'}),frozenset({'MiddleAge'}),0.3333333333333333,1.0,2.0
+frozenset({'MiddleAge'}),frozenset({'IsWorking'}),0.3333333333333333,0.6666666666666666,2.0
+frozenset({'IsWorking'}),frozenset({'Hobbies'}),0.3333333333333333,1.0,2.0
+frozenset({'Hobbies'}),frozenset({'IsWorking'}),0.3333333333333333,0.6666666666666666,2.0
+frozenset({'LongTime'}),frozenset({'Hobbies'}),0.3333333333333333,1.0,2.0
+frozenset({'Hobbies'}),frozenset({'LongTime'}),0.3333333333333333,0.6666666666666666,2.0
+frozenset({'Support_Group'}),frozenset({'MediumTime'}),0.3333333333333333,0.6666666666666666,2.0
+frozenset({'MediumTime'}),frozenset({'Support_Group'}),0.3333333333333333,1.0,2.0
+frozenset({'Social_Club'}),frozenset({'MediumTime'}),0.3333333333333333,0.6666666666666666,2.0
+frozenset({'MediumTime'}),frozenset({'Social_Club'}),0.3333333333333333,1.0,2.0
+frozenset({'LongTime'}),frozenset({'MiddleAge'}),0.3333333333333333,1.0,2.0
+frozenset({'MiddleAge'}),frozenset({'LongTime'}),0.3333333333333333,0.6666666666666666,2.0
+frozenset({'Hobbies'}),frozenset({'MiddleAge'}),0.5,1.0,2.0
+frozenset({'MiddleAge'}),frozenset({'Hobbies'}),0.5,1.0,2.0
+"frozenset({'LongTime', 'IsWorking'})","frozenset({'MiddleAge', 'Hobbies'})",0.3333333333333333,1.0,2.0
+frozenset({'Political'}),"frozenset({'HasFamily', 'Social_Club'})",0.3333333333333333,0.6666666666666666,2.0
+frozenset({'Support_Group'}),"frozenset({'Social_Club', 'MediumTime'})",0.3333333333333333,0.6666666666666666,2.0
+frozenset({'Social_Club'}),"frozenset({'Support_Group', 'MediumTime'})",0.3333333333333333,0.6666666666666666,2.0
+frozenset({'MiddleAge'}),"frozenset({'LongTime', 'Hobbies'})",0.3333333333333333,0.6666666666666666,2.0
+frozenset({'Hobbies'}),"frozenset({'LongTime', 'MiddleAge'})",0.3333333333333333,0.6666666666666666,2.0
+"frozenset({'Support_Group', 'MediumTime'})",frozenset({'Social_Club'}),0.3333333333333333,1.0,2.0
+"frozenset({'Social_Club', 'MediumTime'})",frozenset({'Support_Group'}),0.3333333333333333,1.0,2.0
+frozenset({'Hobbies'}),"frozenset({'IsWorking', 'MiddleAge'})",0.3333333333333333,0.6666666666666666,2.0
+frozenset({'MiddleAge'}),"frozenset({'IsWorking', 'Hobbies'})",0.3333333333333333,0.6666666666666666,2.0
+"frozenset({'HasFamily', 'YoungAge'})",frozenset({'Religious'}),0.3333333333333333,1.0,2.0
+"frozenset({'Religious', 'YoungAge'})",frozenset({'HasFamily'}),0.3333333333333333,1.0,2.0
+frozenset({'Religious'}),"frozenset({'HasFamily', 'YoungAge'})",0.3333333333333333,0.6666666666666666,2.0
+frozenset({'HasFamily'}),"frozenset({'Religious', 'YoungAge'})",0.3333333333333333,0.6666666666666666,2.0
+"frozenset({'MiddleAge', 'Support_Group'})",frozenset({'Hobbies'}),0.3333333333333333,1.0,2.0
+"frozenset({'Hobbies', 'Support_Group'})",frozenset({'MiddleAge'}),0.3333333333333333,1.0,2.0
+frozenset({'YoungAge'}),frozenset({'Religious'}),0.3333333333333333,1.0,2.0
+frozenset({'Religious'}),frozenset({'YoungAge'}),0.3333333333333333,0.6666666666666666,2.0
+frozenset({'YoungAge'}),frozenset({'HasFamily'}),0.3333333333333333,1.0,2.0
+frozenset({'HasFamily'}),frozenset({'YoungAge'}),0.3333333333333333,0.6666666666666666,2.0
+"frozenset({'LongTime', 'MiddleAge'})",frozenset({'Hobbies'}),0.3333333333333333,1.0,2.0
+"frozenset({'LongTime', 'Hobbies'})",frozenset({'MiddleAge'}),0.3333333333333333,1.0,2.0
+"frozenset({'MiddleAge', 'Hobbies'})",frozenset({'IsWorking'}),0.3333333333333333,0.6666666666666666,2.0
+frozenset({'IsWorking'}),"frozenset({'MiddleAge', 'Hobbies'})",0.3333333333333333,1.0,2.0
+frozenset({'LongTime'}),"frozenset({'MiddleAge', 'Hobbies'})",0.3333333333333333,1.0,2.0
+"frozenset({'MiddleAge', 'Hobbies'})",frozenset({'LongTime'}),0.3333333333333333,0.6666666666666666,2.0
+"frozenset({'LongTime', 'IsWorking'})",frozenset({'Hobbies'}),0.3333333333333333,1.0,2.0
+frozenset({'Hobbies'}),"frozenset({'LongTime', 'IsWorking'})",0.3333333333333333,0.6666666666666666,2.0
+"frozenset({'IsWorking', 'MiddleAge'})",frozenset({'Hobbies'}),0.3333333333333333,1.0,2.0
+"frozenset({'IsWorking', 'Hobbies'})",frozenset({'MiddleAge'}),0.3333333333333333,1.0,2.0
+frozenset({'MiddleAge'}),"frozenset({'LongTime', 'IsWorking'})",0.3333333333333333,0.6666666666666666,2.0
+"frozenset({'LongTime', 'IsWorking'})",frozenset({'MiddleAge'}),0.3333333333333333,1.0,2.0
+frozenset({'Social_Club'}),"frozenset({'HasFamily', 'Political'})",0.3333333333333333,0.6666666666666666,2.0
+"frozenset({'MiddleAge', 'Hobbies'})","frozenset({'LongTime', 'IsWorking'})",0.3333333333333333,0.6666666666666666,2.0
+"frozenset({'HasFamily', 'Political'})",frozenset({'Social_Club'}),0.3333333333333333,1.0,2.0
+frozenset({'HasFamily'}),"frozenset({'Political', 'Social_Club'})",0.3333333333333333,0.6666666666666666,2.0
+"frozenset({'HasFamily', 'Social_Club'})",frozenset({'Political'}),0.3333333333333333,1.0,2.0
+frozenset({'Hobbies'}),"frozenset({'MiddleAge', 'Support_Group'})",0.3333333333333333,0.6666666666666666,2.0
+frozenset({'MiddleAge'}),"frozenset({'Hobbies', 'Support_Group'})",0.3333333333333333,0.6666666666666666,2.0
+"frozenset({'Political', 'Social_Club'})",frozenset({'HasFamily'}),0.3333333333333333,1.0,2.0
+frozenset({'MiddleAge'}),"frozenset({'LongTime', 'IsWorking', 'Hobbies'})",0.3333333333333333,0.6666666666666666,2.0
+frozenset({'Hobbies'}),"frozenset({'LongTime', 'IsWorking', 'MiddleAge'})",0.3333333333333333,0.6666666666666666,2.0
+"frozenset({'LongTime', 'IsWorking', 'MiddleAge'})",frozenset({'Hobbies'}),0.3333333333333333,1.0,2.0
+"frozenset({'LongTime', 'IsWorking', 'Hobbies'})",frozenset({'MiddleAge'}),0.3333333333333333,1.0,2.0
+frozenset({'Social_Club'}),frozenset({'HasFamily'}),0.3333333333333333,0.6666666666666666,1.3333333333333333
+frozenset({'HasFamily'}),frozenset({'Social_Club'}),0.3333333333333333,0.6666666666666666,1.3333333333333333
+frozenset({'Support_Group'}),frozenset({'MiddleAge'}),0.3333333333333333,0.6666666666666666,1.3333333333333333
+frozenset({'MiddleAge'}),frozenset({'Support_Group'}),0.3333333333333333,0.6666666666666666,1.3333333333333333
+frozenset({'Support_Group'}),frozenset({'Social_Club'}),0.3333333333333333,0.6666666666666666,1.3333333333333333
+frozenset({'Social_Club'}),frozenset({'Support_Group'}),0.3333333333333333,0.6666666666666666,1.3333333333333333
+frozenset({'Social_Club'}),frozenset({'Religious'}),0.3333333333333333,0.6666666666666666,1.3333333333333333
+frozenset({'Religious'}),frozenset({'Social_Club'}),0.3333333333333333,0.6666666666666666,1.3333333333333333
+frozenset({'Political'}),frozenset({'Social_Club'}),0.3333333333333333,0.6666666666666666,1.3333333333333333
+frozenset({'Social_Club'}),frozenset({'Political'}),0.3333333333333333,0.6666666666666666,1.3333333333333333
+frozenset({'Support_Group'}),frozenset({'Hobbies'}),0.3333333333333333,0.6666666666666666,1.3333333333333333
+frozenset({'Hobbies'}),frozenset({'Support_Group'}),0.3333333333333333,0.6666666666666666,1.3333333333333333
+frozenset({'HasFamily'}),frozenset({'Religious'}),0.3333333333333333,0.6666666666666666,1.3333333333333333
+frozenset({'Religious'}),frozenset({'HasFamily'}),0.3333333333333333,0.6666666666666666,1.3333333333333333
+frozenset({'Political'}),frozenset({'HasFamily'}),0.3333333333333333,0.6666666666666666,1.3333333333333333
+frozenset({'HasFamily'}),frozenset({'Political'}),0.3333333333333333,0.6666666666666666,1.3333333333333333
+frozenset({'Support_Group'}),frozenset({'Political'}),0.3333333333333333,0.6666666666666666,1.3333333333333333
+frozenset({'Political'}),frozenset({'Support_Group'}),0.3333333333333333,0.6666666666666666,1.3333333333333333
+frozenset({'Support_Group'}),"frozenset({'MiddleAge', 'Hobbies'})",0.3333333333333333,0.6666666666666666,1.3333333333333333
+"frozenset({'MiddleAge', 'Hobbies'})",frozenset({'Support_Group'}),0.3333333333333333,0.6666666666666666,1.3333333333333333
